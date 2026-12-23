@@ -5,14 +5,14 @@ An interactive browser-based multiple-choice quiz game built with vanilla HTML, 
 ## Features
 
 - **Live Trivia Questions**: Fetches multiple-choice questions from the [Open Trivia Database API](https://opentdb.com/).
-- **Progress & Scoring**: Displays question progress, a dynamic progress bar, immediate correct/incorrect visual feedback, and live score updates (+10 points per correct answer).
-- **High Scores Leaderboard**: Saves recent scores and high scores in browser localStorage (end.html, highscores.html).
+- **Progress & Scoring**: Displays question progress, a dynamic progress bar, immediate correct/incorrect visual feedback, and live score updates (`+10` points per correct answer).
+- **High Scores Leaderboard**: Saves recent scores and high scores in browser `localStorage` (`end.html`, `highscores.html`).
 
 ## Tech Stack
 
 - HTML5, CSS3, Vanilla JavaScript (ES6+)
 - Open Trivia DB API
-- Browser localStorage
+- Browser `localStorage`
 
 ## Project Structure
 
@@ -29,7 +29,7 @@ An interactive browser-based multiple-choice quiz game built with vanilla HTML, 
 
 ## Running Locally
 
-Because navigation uses root-relative links (/game.html, /highscores.html), serve the project root with a local static server rather than opening index.html directly via ile://:
+Because navigation uses root-relative links (`/game.html`, `/highscores.html`), serve the project root with a local static server rather than opening `index.html` directly via `file://`:
 
 ```bash
 npx serve .
